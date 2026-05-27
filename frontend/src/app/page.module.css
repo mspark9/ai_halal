@@ -1,0 +1,49 @@
+.header {
+  background-color: light-dark(rgba(255, 255, 255, 0.85), rgba(20, 21, 23, 0.85));
+  border-bottom: 1px solid var(--mantine-color-default-border);
+  backdrop-filter: blur(8px);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.hero {
+  background: light-dark(
+    radial-gradient(
+      ellipse at top,
+      var(--mantine-color-halalGreen-0) 0%,
+      var(--mantine-color-body) 60%
+    ),
+    radial-gradient(
+      ellipse at top,
+      rgba(18, 183, 106, 0.08) 0%,
+      var(--mantine-color-body) 60%
+    )
+  );
+}
+
+.dataSection {
+  background-color: light-dark(
+    var(--mantine-color-gray-0),
+    var(--mantine-color-dark-8)
+  );
+}
+
+.featureCard {
+  background-color: var(--mantine-color-body);
+  border: 1px solid var(--mantine-color-default-border);
+  border-radius: 16px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  height: 100%;
+}
+
+.featureCard:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--mantine-shadow-md);
+}
+
+.cta {
+  background-color: var(--mantine-color-halalGreen-9);
+  color: var(--mantine-color-white);
+  border-radius: 24px;
+}
